@@ -31,6 +31,10 @@ A modular, production-ready Instagram bot using Python 3.11 and [instagrapi](htt
 - All actions have random delays to mimic human behavior.
 - Extend `actions.py` for more features.
 
+## env style
+USERNAME:username
+PASSWORD :password
+
 ## License
 
 MIT
